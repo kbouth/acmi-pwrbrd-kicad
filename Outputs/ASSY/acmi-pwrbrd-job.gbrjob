@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.6-10.0.6~ubuntu22.04.1"
     },
-    "CreationDate": "2026-11-10T09:52:24-05:00"
+    "CreationDate": "2026-12-16T14:24:29-05:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -40,58 +40,13 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "acmi-pwrbrd-F_Cu.gtl",
-      "FileFunction": "Copper,L1,Top",
+      "Path": "acmi-pwrbrd-F_Fab.gbr",
+      "FileFunction": "AssemblyDrawing,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "acmi-pwrbrd-In1_Cu.g1",
-      "FileFunction": "Copper,L2,Inr",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "acmi-pwrbrd-In2_Cu.g2",
-      "FileFunction": "Copper,L3,Inr",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "acmi-pwrbrd-B_Cu.gbl",
-      "FileFunction": "Copper,L4,Bot",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "acmi-pwrbrd-F_Paste.gtp",
-      "FileFunction": "SolderPaste,Top",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "acmi-pwrbrd-B_Paste.gbp",
-      "FileFunction": "SolderPaste,Bot",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "acmi-pwrbrd-F_Silkscreen.gto",
-      "FileFunction": "Legend,Top",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "acmi-pwrbrd-B_Silkscreen.gbo",
-      "FileFunction": "Legend,Bot",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "acmi-pwrbrd-F_Mask.gts",
-      "FileFunction": "SolderMask,Top",
-      "FilePolarity": "Negative"
-    },
-    {
-      "Path": "acmi-pwrbrd-B_Mask.gbs",
-      "FileFunction": "SolderMask,Bot",
-      "FilePolarity": "Negative"
-    },
-    {
-      "Path": "acmi-pwrbrd-Edge_Cuts.gm1",
-      "FileFunction": "Profile",
+      "Path": "acmi-pwrbrd-B_Fab.gbr",
+      "FileFunction": "AssemblyDrawing,Bot",
       "FilePolarity": "Positive"
     }
   ],
